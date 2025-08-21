@@ -1,0 +1,3 @@
+- [Home]
+- [Logic Operations]
+    - [NOT]

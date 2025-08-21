@@ -1,3 +1,4 @@
 - [Home](https://www.github.com/kuroninninja/pylogic/wiki)
 - [Logic Operations](https://www.github.com/kuroninninja/pylogic/wiki/Logic-Operations)
     - [NOT](https://www.github.com/kuroninninja/pylogic/wiki/NOT)
+    - [OR](https://www.github.com/kuroninninja/pylogic/wiki/OR)

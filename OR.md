@@ -1,3 +1,3 @@
 ## Usage
 
-`OR` takes in 
+`OR` takes in two values and outputs one value.

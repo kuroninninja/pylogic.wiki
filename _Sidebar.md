@@ -1,3 +1,3 @@
-- [Home]
+- [Home](https://www.github.com/kuroninninja/pylogic/wiki)
 - [Logic Operations]
     - [NOT]

@@ -1,6 +1,6 @@
 `pylogic` currently supports 9 logic functions:
 
-- NOT
+- [NOT](https://www.github.com/kuroninninja/pylogic/wiki/NOT)
 - OR
 - NOR
 - AND

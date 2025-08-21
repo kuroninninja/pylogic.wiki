@@ -7,7 +7,7 @@
 - NAND
 - XOR
 - XNOR
-- IMPLY and
+- IMPLY
 - NIMPLY
 
 For each function, the page will contain usage and truth tables.

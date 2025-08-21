@@ -1,6 +1,6 @@
 ## Usage
 
-`NOT` takes in one value and outputs one value.
+`NOT` takes in one value and outputs one value:
 
 ```python
 >>> NOT(a, b)

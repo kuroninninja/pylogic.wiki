@@ -3,8 +3,8 @@
 `NOT` takes in one value and outputs one value:
 
 ```python
->>> NOT(a, b)
-c
+>>> NOT(a)
+b
 ```
 
 ## Truth Table

@@ -1,11 +1,15 @@
 - [Home](https://www.github.com/kuroninninja/pylogic/wiki)
-- [Logic Operations](https://www.github.com/kuroninninja/pylogic/wiki/Logic-Operations)
-    - [NOT](https://www.github.com/kuroninninja/pylogic/wiki/NOT)
-    - [OR](https://www.github.com/kuroninninja/pylogic/wiki/OR)
-    - [NOR](https://www.github.com/kuroninninja/pylogic/wiki/NOR)
-    - [AND](https://www.github.com/kuroninninja/pylogic/wiki/AND)
-    - [NAND](https://www.github.com/kuroninninja/pylogic/wiki/NAND)
-    - [XOR](https://www.github.com/kuroninninja/pylogic/wiki/XOR)
-    - [XNOR](https://www.github.com/kuroninninja/pylogic/wiki/XNOR)
-    - [IMPLY](https://www.github.com/kuroninninja/pylogic/wiki/IMPLY)
-    - [NIMPLY](https://www.github.com/kuroninninja/pylogic/wiki/NIMPLY)
+
+<details>
+<summary>Logic Operations</summary>
+
+- [NOT](https://www.github.com/kuroninninja/pylogic/wiki/NOT)
+- [OR](https://www.github.com/kuroninninja/pylogic/wiki/OR)
+- [NOR](https://www.github.com/kuroninninja/pylogic/wiki/NOR)
+- [AND](https://www.github.com/kuroninninja/pylogic/wiki/AND)
+- [NAND](https://www.github.com/kuroninninja/pylogic/wiki/NAND)
+- [XOR](https://www.github.com/kuroninninja/pylogic/wiki/XOR)
+- [XNOR](https://www.github.com/kuroninninja/pylogic/wiki/XNOR)
+- [IMPLY](https://www.github.com/kuroninninja/pylogic/wiki/IMPLY)
+- [NIMPLY](https://www.github.com/kuroninninja/pylogic/wiki/NIMPLY)
+</details>

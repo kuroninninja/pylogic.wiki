@@ -13,3 +13,9 @@
 - [IMPLY](https://www.github.com/kuroninninja/pylogic/wiki/IMPLY)
 - [NIMPLY](https://www.github.com/kuroninninja/pylogic/wiki/NIMPLY)
 </details>
+
+<details>
+<summary>BinaryNum class</summary>
+
+- [BinaryNum](https://www.github.com/kuroninninja/pylogic/wiki/BinaryNum)
+</details>
